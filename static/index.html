@@ -135,6 +135,8 @@
 .bc{display:flex;flex-direction:column;gap:18px;padding:24px;border-radius:var(--r-lg);background:var(--panel);border:1px solid var(--line);box-shadow:var(--panel-shadow);overflow:hidden;transition:transform .5s var(--ease),border-color .4s;transform-style:preserve-3d}
 .bc:hover{border-color:var(--line-2)}
 .bc-kicker{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.08em;color:var(--faint);text-transform:uppercase}
+.bc.discover-promo{grid-column:1/-1;background:linear-gradient(90deg,var(--bg-2) 43%,transparent 83%),url('/assets/discover.svg?v=1') right bottom / auto 100% no-repeat,var(--bg-2)}
+@media(max-width:960px){.bc.discover-promo{padding-bottom:110px;background:linear-gradient(var(--bg-2) 54%,transparent 92%),url('/assets/discover.svg?v=1') 78% bottom / auto 200px no-repeat,var(--bg-2)}}
 .bc h3{margin-top:6px;font-size:1.3rem;font-weight:700;letter-spacing:-.01em}
 .bc p{margin-top:8px;font-size:14px;color:var(--muted);line-height:1.7}
 .bc-link{margin-top:auto;display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;color:var(--fg-2);transition:color .3s}
@@ -512,7 +514,7 @@ X = np.fft.<span class="t-f">rfft</span>(sig)
     <div class="sec-head" data-reveal>
       <span class="eyebrow"><i></i>Products · 产品矩阵</span>
       <h2 class="sec-title">一个平台，<br><span class="grad-text">贯通本科进阶全链路。</span></h2>
-      <p class="sec-sub">从竞赛真题到专业课笔记，从 AI 编程到开源科研——十个板块彼此联通，把碎片化的信息差，重构成可以按图索骥的成长路径。</p>
+      <p class="sec-sub">从竞赛真题、专业课笔记到 AI 编程和开源实践，按学习目标选择入口。</p>
     </div>
 
     <div class="bento">
@@ -630,6 +632,15 @@ X = np.fft.<span class="t-f">rfft</span>(sig)
         <div class="bc-vis orb" aria-hidden="true"><div class="o"></div><div class="wave"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i></div></div>
         <div><span class="bc-kicker">10 · AI Tutor</span><h3>AI 学术助教</h3><p>24h 在线，公式推导、代码答疑、资源检索随问随答。</p></div>
         <span class="bc-link">和它聊聊<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+      </a>
+
+      <a class="bc spot discover-promo" href="/discover" data-reveal>
+        <div class="bc-txt" style="max-width:510px">
+          <span class="bc-kicker">11 · Discovery</span>
+          <h3>全球发现</h3>
+          <p>找免费算力和学生福利，跟进 AI 视频工具的更新，发掘值得写中文教程的海外开源项目。</p>
+        </div>
+        <span class="bc-link">浏览本期发现 ↗</span>
       </a>
     </div>
   </div>
@@ -1016,6 +1027,8 @@ updateShowcase();window.addEventListener('resize',updateShowcase);
 /* showcase internals */
 (function(){
   var sc=$('.sc-win');
+  var ans=$('#scAnswer'),full='η = 1 − T<sub>c</sub>/T<sub>h</sub>，由两个等温 + 两个绝热过程联立 V<sub>2</sub>/V<sub>1</sub> = V<sub>3</sub>/V<sub>4</sub> 得出。';
+  var plain=full.replace(/<[^>]+>/g,'');
   observe(sc,function(){
     $$('.ring .fg',sc).forEach(function(c){c.style.strokeDashoffset=201*(1-parseFloat(c.getAttribute('data-p'))/100)});
     $$('#scCols span').forEach(function(s,i){setTimeout(function(){s.style.height=s.getAttribute('data-h')+'%'},i*90)});
@@ -1023,8 +1036,6 @@ updateShowcase();window.addEventListener('resize',updateShowcase);
     $$('[data-count]',sc).forEach(function(c){if(!c._counted){c._counted=1;countUp(c)}});
     typeAnswer();
   });
-  var ans=$('#scAnswer'),full='η = 1 − T<sub>c</sub>/T<sub>h</sub>，由两个等温 + 两个绝热过程联立 V<sub>2</sub>/V<sub>1</sub> = V<sub>3</sub>/V<sub>4</sub> 得出。';
-  var plain=full.replace(/<[^>]+>/g,'');
   function typeAnswer(){
     if(REDUCED){ans.innerHTML=full;return}
     var i=0;(function step(){i++;ans.innerHTML=esc(plain.slice(0,i))+'<span class="caret"></span>';if(i<plain.length)setTimeout(step,45);else setTimeout(function(){ans.innerHTML=full+'<span class="caret"></span>'},300)})();

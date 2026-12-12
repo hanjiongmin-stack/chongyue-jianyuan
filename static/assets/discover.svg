@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" fill="none">
+<defs>
+ <radialGradient id="light"><stop stop-color="#ffd5a6" stop-opacity=".43"/><stop offset="1" stop-color="#68b9ff" stop-opacity="0"/></radialGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff1c0"/><stop offset="1" stop-color="#f49779"/></linearGradient>
+ <linearGradient id="ink"><stop stop-color="#5685c1"/><stop offset=".52" stop-color="#7fe3d5"/><stop offset="1" stop-color="#4099bc"/></linearGradient>
+ <path id="ridge" d="M-40 160 Q73 100 147 160 T330 176 Q382 142 425 163 T545 153 C616 100 643 185 800 67"/>
+</defs>
+<circle cx="503" cy="108" r="202" fill="url(#light)"/>
+<g stroke="#8dcfcc" stroke-width=".65" opacity=".45">
+ <circle cx="503" cy="108" r="75"/><circle cx="503" cy="108" r="99" stroke-dasharray="2 5"/>
+ <path d="M503 0v260M175 108h535M270 255Q344 6 724 42"/>
+</g>
+<circle cx="503" cy="108" r="46" fill="url(#sun)"/>
+<path fill="#4e93b5" opacity=".52" d="M0 250V110l94 32 73-37 37 11 97-55 90 75 55-10 27 10 54-14 82-49 31 12 120-57v222"/>
+<path fill="#205779" d="M0 260V184l170-59 37 20 58-56 53 38 34-7 75 47 61-15 44 7 80-52 41 14 91-59 26 13v185"/>
+<path fill="#102e43" d="M0 260V153L95 99l148 92 84-30 65-46 56 38 73 29 80-30 43-35 42 5 74-29v167"/>
+<g stroke="url(#ink)" stroke-width="1"><use href="#ridge" transform="translate(0 0) skewX(-6.08)" opacity="0.87"/>
+<use href="#ridge" transform="translate(0 5.2) skewX(-5.7)" opacity="0.85"/>
+<use href="#ridge" transform="translate(0 10.4) skewX(-5.32)" opacity="0.83"/>
+<use href="#ridge" transform="translate(0 15.600000000000001) skewX(-4.94)" opacity="0.81"/>
+<use href="#ridge" transform="translate(0 20.8) skewX(-4.5600000000000005)" opacity="0.79"/>
+<use href="#ridge" transform="translate(0 26) skewX(-4.18)" opacity="0.77"/>
+<use href="#ridge" transform="translate(0 31.200000000000003) skewX(-3.8)" opacity="0.74"/>
+<use href="#ridge" transform="translate(0 36.4) skewX(-3.42)" opacity="0.72"/>
+<use href="#ridge" transform="translate(0 41.6) skewX(-3.04)" opacity="0.70"/>
+<use href="#ridge" transform="translate(0 46.800000000000004) skewX(-2.66)" opacity="0.68"/>
+<use href="#ridge" transform="translate(0 52) skewX(-2.2800000000000002)" opacity="0.66"/>
+<use href="#ridge" transform="translate(0 57.2) skewX(-1.9)" opacity="0.64"/>
+<use href="#ridge" transform="translate(0 62.400000000000006) skewX(-1.52)" opacity="0.62"/>
+<use href="#ridge" transform="translate(0 67.60000000000001) skewX(-1.1400000000000001)" opacity="0.60"/>
+<use href="#ridge" transform="translate(0 72.8) skewX(-0.76)" opacity="0.58"/>
+<use href="#ridge" transform="translate(0 78) skewX(-0.38)" opacity="0.55"/>
+<use href="#ridge" transform="translate(0 83.2) skewX(0)" opacity="0.53"/>
+<use href="#ridge" transform="translate(0 88.4) skewX(0.38)" opacity="0.51"/>
+<use href="#ridge" transform="translate(0 93.60000000000001) skewX(0.76)" opacity="0.49"/>
+<use href="#ridge" transform="translate(0 98.8) skewX(1.1400000000000001)" opacity="0.47"/>
+<use href="#ridge" transform="translate(0 104) skewX(1.52)" opacity="0.45"/>
+<use href="#ridge" transform="translate(0 109.2) skewX(1.9)" opacity="0.43"/>
+<use href="#ridge" transform="translate(0 114.4) skewX(2.2800000000000002)" opacity="0.41"/>
+<use href="#ridge" transform="translate(0 119.60000000000001) skewX(2.66)" opacity="0.39"/>
+<use href="#ridge" transform="translate(0 124.80000000000001) skewX(3.04)" opacity="0.37"/>
+<use href="#ridge" transform="translate(0 130) skewX(3.42)" opacity="0.34"/>
+<use href="#ridge" transform="translate(0 135.20000000000002) skewX(3.8)" opacity="0.32"/>
+<use href="#ridge" transform="translate(0 140.4) skewX(4.18)" opacity="0.30"/>
+<use href="#ridge" transform="translate(0 145.6) skewX(4.5600000000000005)" opacity="0.28"/>
+<use href="#ridge" transform="translate(0 150.8) skewX(4.94)" opacity="0.26"/>
+<use href="#ridge" transform="translate(0 156) skewX(5.32)" opacity="0.24"/>
+<use href="#ridge" transform="translate(0 161.20000000000002) skewX(5.7)" opacity="0.22"/>
+<use href="#ridge" transform="translate(0 166.4) skewX(6.08)" opacity="0.20"/></g>
+<g fill="#96f7ec" stroke="#69cbc6"><circle cx="377" cy="56" r="3"/><circle cx="612" cy="41" r="2"/><circle cx="657" cy="108" r="2"/>
+<path d="M694 21v12m-6-6h12M211 61h9m-4-5v10M419 23v8m-4-4h8"/></g>
+</svg>

@@ -1,4 +1,5 @@
 """Build the public discovery snapshot. Only scheduled jobs contact search providers."""
+from html import unescape
 import json
 import os
 import re
@@ -48,13 +49,46 @@ def safe_url(link, hosts):
 
 
 def request(client, url, **kwargs):
+    if urlsplit(url).hostname == "api.github.com" and os.getenv("DISCOVERY_GITHUB_TOKEN"):
+        kwargs["headers"] = {"Authorization": "Bearer " + os.environ["DISCOVERY_GITHUB_TOKEN"]}
     try:
         response = client.request("POST" if "json" in kwargs else "GET", url, **kwargs)
         response.raise_for_status()
         return response.json()
     except (httpx.HTTPError, ValueError) as exc:
-        print("Source unavailable:", urlsplit(url).hostname, type(exc).__name__)
+        print("Source unavailable:", urlsplit(url).hostname, type(exc).__name__, getattr(getattr(exc, "response", None), "status_code", ""))
         return None
+
+
+PACK = "https://education.github.com/pack"
+STUDENT_TOOLS = {
+    "Name.com": "给作品集和学生项目申请域名。先看可选后缀、免费期限与续费价格。",
+    "GitHub Codespaces": "在浏览器中打开云端开发环境。运行项目前先查看每月计算和存储额度。",
+    "GitHub Copilot": "查看在校生可申请的 AI 编程服务、模型范围与用量限制。",
+    "MongoDB": "给课程项目配一个云数据库。先确认可用额度与到期后的处理方式。",
+    "DataCamp": "用交互式练习学习数据分析。进入学生包查看包含的课程和学习期限。",
+    "Heroku": "为课程网站或 API 原型查看云端部署优惠，注意额度期限和超额费用。",
+    "Deepnote": "和同学在云端笔记本里协作分析数据，查看教育计划的资源限制。",
+    "FrontendMasters": "练习 JavaScript 和前端工程，查看参与学生可访问的课程。",
+    "GitHub Pages": "为开源仓库创建静态文档站，或发布个人作品集。",
+}
+
+
+def student_items(client):
+    try:
+        page = client.get(PACK, headers={"Accept-Language": "en-US,en;q=0.9"})
+        page.raise_for_status()
+    except httpx.HTTPError:
+        print("Student directory unavailable")
+        return
+    for card in page.text.split('class="pack-offer-card ')[1:]:
+        match = re.search(r'<h3 id="([a-zA-Z0-9_-]+)"[^>]*>([^<]+)</h3>', card)
+        if match:
+            name = unescape(match[2]).strip()
+            if name in STUDENT_TOOLS:
+                yield dict(section="free", title=name, url=PACK + "#" + match[1],
+                           description=STUDENT_TOOLS[name], tag="学生福利",
+                           source="GitHub Education", meta="学生包收录 · 条件见官网")
 
 
 def github_items(client, now):
@@ -111,6 +145,8 @@ def enrich(client, key, items, today):
             link = safe_url(row.get("link") or "", OFFICIAL)
             if not link or not row.get("title") or not row.get("description"):
                 continue
+            if "site:" + urlsplit(link).hostname.removeprefix("www.") not in query:
+                continue
             if any(item["url"].rstrip("/") == link.rstrip("/") for item in items):
                 continue
             items.append(dict(section=section, title=clean(row["title"], 100), tag=tag,
@@ -131,6 +167,7 @@ def build():
     items = json.loads((ROOT / "content/discovery-free.json").read_text(encoding="utf-8"))
     key = os.getenv("BRIGHTDATA_API_KEY", "").strip()
     with httpx.Client(timeout=22, headers={"User-Agent": "ChongyueDiscovery/1.0"}) as client:
+        items.extend(student_items(client))
         seen = set()
         for item in github_items(client, now):
             if item["url"] not in seen:

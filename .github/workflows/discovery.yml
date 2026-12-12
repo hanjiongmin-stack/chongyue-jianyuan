@@ -23,6 +23,7 @@ jobs:
       - name: Collect public records
         run: python scripts/discover.py
         env:
+          DISCOVERY_GITHUB_TOKEN: ${{ github.token }}
           BRIGHTDATA_API_KEY: ${{ secrets.BRIGHTDATA_API_KEY }}
           BRIGHTDATA_ZONE: ${{ vars.BRIGHTDATA_ZONE }}
       - name: Publish JSON only, without deploying the app

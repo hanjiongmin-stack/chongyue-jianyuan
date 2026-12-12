@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T07:17:47+00:00",
+  "updated": "2026-12-12T07:25:48+00:00",
   "items": [
     {
       "section": "free",
@@ -54,6 +54,87 @@
       "description": "把网页搜索结果接入程序，做选题跟踪或资料整理。免费额度可能与其他产品共享，先检查账户用量。",
       "source": "Bright Data",
       "meta": "查询配额"
+    },
+    {
+      "section": "free",
+      "title": "Name.com",
+      "url": "https://education.github.com/pack#namecom",
+      "description": "给作品集和学生项目申请域名。先看可选后缀、免费期限与续费价格。",
+      "tag": "学生福利",
+      "source": "GitHub Education",
+      "meta": "学生包收录 · 条件见官网"
+    },
+    {
+      "section": "free",
+      "title": "Heroku",
+      "url": "https://education.github.com/pack#heroku",
+      "description": "为课程网站或 API 原型查看云端部署优惠，注意额度期限和超额费用。",
+      "tag": "学生福利",
+      "source": "GitHub Education",
+      "meta": "学生包收录 · 条件见官网"
+    },
+    {
+      "section": "free",
+      "title": "GitHub Copilot",
+      "url": "https://education.github.com/pack#github-copilot",
+      "description": "查看在校生可申请的 AI 编程服务、模型范围与用量限制。",
+      "tag": "学生福利",
+      "source": "GitHub Education",
+      "meta": "学生包收录 · 条件见官网"
+    },
+    {
+      "section": "free",
+      "title": "DataCamp",
+      "url": "https://education.github.com/pack#datacamp",
+      "description": "用交互式练习学习数据分析。进入学生包查看包含的课程和学习期限。",
+      "tag": "学生福利",
+      "source": "GitHub Education",
+      "meta": "学生包收录 · 条件见官网"
+    },
+    {
+      "section": "free",
+      "title": "MongoDB",
+      "url": "https://education.github.com/pack#mongodb",
+      "description": "给课程项目配一个云数据库。先确认可用额度与到期后的处理方式。",
+      "tag": "学生福利",
+      "source": "GitHub Education",
+      "meta": "学生包收录 · 条件见官网"
+    },
+    {
+      "section": "free",
+      "title": "GitHub Codespaces",
+      "url": "https://education.github.com/pack#github-codespaces",
+      "description": "在浏览器中打开云端开发环境。运行项目前先查看每月计算和存储额度。",
+      "tag": "学生福利",
+      "source": "GitHub Education",
+      "meta": "学生包收录 · 条件见官网"
+    },
+    {
+      "section": "free",
+      "title": "GitHub Pages",
+      "url": "https://education.github.com/pack#github-pages",
+      "description": "为开源仓库创建静态文档站，或发布个人作品集。",
+      "tag": "学生福利",
+      "source": "GitHub Education",
+      "meta": "学生包收录 · 条件见官网"
+    },
+    {
+      "section": "free",
+      "title": "FrontendMasters",
+      "url": "https://education.github.com/pack#frontendmasters",
+      "description": "练习 JavaScript 和前端工程，查看参与学生可访问的课程。",
+      "tag": "学生福利",
+      "source": "GitHub Education",
+      "meta": "学生包收录 · 条件见官网"
+    },
+    {
+      "section": "free",
+      "title": "Deepnote",
+      "url": "https://education.github.com/pack#deepnote",
+      "description": "和同学在云端笔记本里协作分析数据，查看教育计划的资源限制。",
+      "tag": "学生福利",
+      "source": "GitHub Education",
+      "meta": "学生包收录 · 条件见官网"
     },
     {
       "section": "ai",
@@ -142,7 +223,7 @@
       "tag": "开发工具",
       "description": "Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: detect → plan → approve → apply → verify. No GoLive account, back",
       "source": "GitHub",
-      "meta": "★ 1,681 · MIT",
+      "meta": "★ 1,682 · MIT",
       "date": "2026-09-23"
     },
     {
@@ -202,7 +283,7 @@
       "tag": "嵌入式",
       "description": "Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters",
       "source": "GitHub",
-      "meta": "★ 1,258 · GPL-3.0",
+      "meta": "★ 1,259 · GPL-3.0",
       "date": "2026-11-13"
     },
     {

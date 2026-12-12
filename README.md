@@ -42,6 +42,7 @@
 | [**高等化学**](https://chongyue-jianyuan.onrender.com/chemistry) | 有机、无机、物理化学、分析化学、生物化学五份讲义（有机化学共 19 章）。反应式和公式由 MathJax 渲染，支持全文搜索、章节导航和随堂测验 |
 | [**Python 数据分析**](https://chongyue-jianyuan.onrender.com/python-course) | 8 周课程、8 个实战项目（从成绩计算器到房价预测、鸢尾花分类）。代码块通过 Pyodide 在浏览器中直接运行，自动记录学习进度 |
 | [**AI 编程专区**](https://chongyue-jianyuan.onrender.com/ai-coding) | AI 开发者成长路线：从写好 Prompt，到让 Agent 规划、编码、测试和提交；包含技能自测、阶梯式实战项目和可直接复制的提示词模板 |
+| [**全球发现**](https://chongyue-jianyuan.onrender.com/discover) | 查找学生福利、免费算力与 API，追踪 AI 视频工具新版本，发掘海外开源项目。支持栏目搜索、分类筛选和本机收藏，详见[每日更新与 Bright Data 配置](docs/discovery.md) |
 | [**科研孵化**](https://chongyue-jianyuan.onrender.com/research) | 实时展示 AI 与数据科学领域的 GitHub 高星项目和可认领的 Good First Issue，演示从 Fork 到 Merge 的完整贡献流程，并整理科研与论文写作资料 |
 | [**学习资源库**](https://chongyue-jianyuan.onrender.com/knowledge) | 课件、真题、论文模板与备考资料，按分类和标签整理，支持关键词搜索、在线预览、收藏和进度标记 |
 | [**多维知识库**](https://chongyue-jianyuan.onrender.com/knowledge-base) | 计算机、数学、信号与系统、化学、数据科学等 9 个学科的知识专题入口 |

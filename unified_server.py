@@ -75,6 +75,7 @@ from routers.elite import router as elite_router
 from routers.content import router as content_router, public_router as files_router
 from routers.admin import require_admin
 from content_store import store as content_store
+from routers.discovery import router as discovery_router
 from routers.vocabulary import router as vocabulary_router
 
 # ============================================================
@@ -220,6 +221,10 @@ class _SEOInjectMiddleware(BaseHTTPMiddleware):
         "/ai-coding": {
             "title": "AI 编程专区 — 崇岳鉴渊",
             "desc": "Claude Code 工作流、Cursor 前端实战、Prompt 工程——AI 编程教学与工程脚手架。",
+        },
+        "/discover": {
+            "title": "全球发现 — 崇岳鉴渊",
+            "desc": "查找学生免费资源、GPU 算力与 API 额度，跟进 AI 视频工具，发现海外开源项目。",
         },
         "/research": {
             "title": "科研孵化 — 崇岳鉴渊",
@@ -820,6 +825,7 @@ async def _proxy(request: Request, strip_prefix: str = "") -> Response:
 # ============================================================
 app.include_router(auth_router)
 app.include_router(vocabulary_router)
+app.include_router(discovery_router)
 app.include_router(users_router)
 app.include_router(ai_router)
 app.include_router(admin_router)
@@ -1441,6 +1447,7 @@ async def sitemap():
         ("/knowledge", "daily", "0.9"),
         ("/knowledge-base", "weekly", "0.8"),
         ("/ielts", "daily", "0.7"),
+        ("/discover", "daily", "0.8"),
         ("/ai-coding", "weekly", "0.8"),
         ("/research", "weekly", "0.7"),
         ("/math", "weekly", "0.9"),
