@@ -1,0 +1,41 @@
+name: Discovery
+on:
+  schedule:
+    - cron: '23 23 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/discover.py', 'content/discovery-free.json', '.github/workflows/discovery.yml']
+permissions:
+  contents: write
+concurrency: discovery-feed
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install httpx==0.28.1
+      - name: Collect public records
+        run: python scripts/discover.py
+        env:
+          BRIGHTDATA_API_KEY: ${{ secrets.BRIGHTDATA_API_KEY }}
+          BRIGHTDATA_ZONE: ${{ vars.BRIGHTDATA_ZONE }}
+      - name: Publish JSON only, without deploying the app
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          parent=()
+          if git ls-remote --exit-code origin refs/heads/discovery-data; then
+            git fetch --depth=1 origin refs/heads/discovery-data
+            parent=(-p FETCH_HEAD)
+          fi
+          blob=$(git hash-object -w content/discovery.json)
+          tree=$(printf '100644 blob %s\tdiscovery.json\n' "$blob" | git mktree)
+          commit=$(git commit-tree "$tree" "${parent[@]}" -m "data: daily discovery [skip render]")
+          git push origin "$commit:refs/heads/discovery-data"

@@ -1,0 +1,56 @@
+[
+  {
+    "section": "free",
+    "title": "GitHub 学生开发包",
+    "tag": "学生福利",
+    "url": "https://education.github.com/pack",
+    "description": "通过在校身份验证后，按项目需要挑选开发工具、域名和云服务。各合作方的领取条件不同。",
+    "source": "GitHub Education",
+    "meta": "需学生认证"
+  },
+  {
+    "section": "free",
+    "title": "Google Colab",
+    "tag": "云算力",
+    "url": "https://research.google.com/colaboratory/faq.html",
+    "description": "在浏览器运行 Python 笔记本，适合先试跑模型和课程实验。免费 GPU 的型号和可用时长随供需变化。",
+    "source": "Google Research",
+    "meta": "动态配额"
+  },
+  {
+    "section": "free",
+    "title": "Gemini API",
+    "tag": "API 额度",
+    "url": "https://ai.google.dev/gemini-api/docs/pricing",
+    "description": "对照各模型的免费层和付费层，挑一个做图文问答原型。使用前先确认所在地区和数据使用条款。",
+    "source": "Google AI",
+    "meta": "按模型查看"
+  },
+  {
+    "section": "free",
+    "title": "Azure for Students",
+    "tag": "云算力",
+    "url": "https://azure.microsoft.com/en-us/free/students/",
+    "description": "用学生账户申请云服务额度，尝试部署课程网站或数据库。申请前确认学校资格与可用服务。",
+    "source": "Microsoft Azure",
+    "meta": "需学生认证"
+  },
+  {
+    "section": "free",
+    "title": "JetBrains 学生包",
+    "tag": "学生福利",
+    "url": "https://www.jetbrains.com/academy/student-pack/",
+    "description": "用教育许可学习 Python、C++ 和 Java 开发。个人学习与商业项目的授权范围不同。",
+    "source": "JetBrains",
+    "meta": "教育许可"
+  },
+  {
+    "section": "free",
+    "title": "Bright Data SERP API",
+    "tag": "API 额度",
+    "url": "https://brightdata.com/products/serp-api",
+    "description": "把网页搜索结果接入程序，做选题跟踪或资料整理。免费额度可能与其他产品共享，先检查账户用量。",
+    "source": "Bright Data",
+    "meta": "查询配额"
+  }
+]
