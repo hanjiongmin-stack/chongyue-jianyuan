@@ -1,0 +1,320 @@
+{
+  "updated": "2026-12-12T07:27:10+00:00",
+  "items": [
+    {
+      "section": "free",
+      "title": "GitHub 学生开发包",
+      "tag": "学生福利",
+      "url": "https://education.github.com/pack",
+      "description": "通过在校身份验证后，按项目需要挑选开发工具、域名和云服务。各合作方的领取条件不同。",
+      "source": "GitHub Education",
+      "meta": "需学生认证"
+    },
+    {
+      "section": "free",
+      "title": "Google Colab",
+      "tag": "云算力",
+      "url": "https://research.google.com/colaboratory/faq.html",
+      "description": "在浏览器运行 Python 笔记本，适合先试跑模型和课程实验。免费 GPU 的型号和可用时长随供需变化。",
+      "source": "Google Research",
+      "meta": "动态配额"
+    },
+    {
+      "section": "free",
+      "title": "Gemini API",
+      "tag": "API 额度",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "description": "对照各模型的免费层和付费层，挑一个做图文问答原型。使用前先确认所在地区和数据使用条款。",
+      "source": "Google AI",
+      "meta": "按模型查看"
+    },
+    {
+      "section": "free",
+      "title": "Azure for Students",
+      "tag": "云算力",
+      "url": "https://azure.microsoft.com/en-us/free/students/",
+      "description": "用学生账户申请云服务额度，尝试部署课程网站或数据库。申请前确认学校资格与可用服务。",
+      "source": "Microsoft Azure",
+      "meta": "需学生认证"
+    },
+    {
+      "section": "free",
+      "title": "JetBrains 学生包",
+      "tag": "学生福利",
+      "url": "https://www.jetbrains.com/academy/student-pack/",
+      "description": "用教育许可学习 Python、C++ 和 Java 开发。个人学习与商业项目的授权范围不同。",
+      "source": "JetBrains",
+      "meta": "教育许可"
+    },
+    {
+      "section": "free",
+      "title": "Bright Data SERP API",
+      "tag": "API 额度",
+      "url": "https://brightdata.com/products/serp-api",
+      "description": "把网页搜索结果接入程序，做选题跟踪或资料整理。免费额度可能与其他产品共享，先检查账户用量。",
+      "source": "Bright Data",
+      "meta": "查询配额"
+    },
+    {
+      "section": "free",
+      "title": "Name.com",
+      "url": "https://education.github.com/pack#namecom",
+      "description": "给作品集和学生项目申请域名。先看可选后缀、免费期限与续费价格。",
+      "tag": "学生福利",
+      "source": "GitHub Education",
+      "meta": "学生包收录 · 条件见官网"
+    },
+    {
+      "section": "free",
+      "title": "Heroku",
+      "url": "https://education.github.com/pack#heroku",
+      "description": "为课程网站或 API 原型查看云端部署优惠，注意额度期限和超额费用。",
+      "tag": "学生福利",
+      "source": "GitHub Education",
+      "meta": "学生包收录 · 条件见官网"
+    },
+    {
+      "section": "free",
+      "title": "GitHub Copilot",
+      "url": "https://education.github.com/pack#github-copilot",
+      "description": "查看在校生可申请的 AI 编程服务、模型范围与用量限制。",
+      "tag": "学生福利",
+      "source": "GitHub Education",
+      "meta": "学生包收录 · 条件见官网"
+    },
+    {
+      "section": "free",
+      "title": "DataCamp",
+      "url": "https://education.github.com/pack#datacamp",
+      "description": "用交互式练习学习数据分析。进入学生包查看包含的课程和学习期限。",
+      "tag": "学生福利",
+      "source": "GitHub Education",
+      "meta": "学生包收录 · 条件见官网"
+    },
+    {
+      "section": "free",
+      "title": "MongoDB",
+      "url": "https://education.github.com/pack#mongodb",
+      "description": "给课程项目配一个云数据库。先确认可用额度与到期后的处理方式。",
+      "tag": "学生福利",
+      "source": "GitHub Education",
+      "meta": "学生包收录 · 条件见官网"
+    },
+    {
+      "section": "free",
+      "title": "GitHub Codespaces",
+      "url": "https://education.github.com/pack#github-codespaces",
+      "description": "在浏览器中打开云端开发环境。运行项目前先查看每月计算和存储额度。",
+      "tag": "学生福利",
+      "source": "GitHub Education",
+      "meta": "学生包收录 · 条件见官网"
+    },
+    {
+      "section": "free",
+      "title": "GitHub Pages",
+      "url": "https://education.github.com/pack#github-pages",
+      "description": "为开源仓库创建静态文档站，或发布个人作品集。",
+      "tag": "学生福利",
+      "source": "GitHub Education",
+      "meta": "学生包收录 · 条件见官网"
+    },
+    {
+      "section": "free",
+      "title": "FrontendMasters",
+      "url": "https://education.github.com/pack#frontendmasters",
+      "description": "练习 JavaScript 和前端工程，查看参与学生可访问的课程。",
+      "tag": "学生福利",
+      "source": "GitHub Education",
+      "meta": "学生包收录 · 条件见官网"
+    },
+    {
+      "section": "free",
+      "title": "Deepnote",
+      "url": "https://education.github.com/pack#deepnote",
+      "description": "和同学在云端笔记本里协作分析数据，查看教育计划的资源限制。",
+      "tag": "学生福利",
+      "source": "GitHub Education",
+      "meta": "学生包收录 · 条件见官网"
+    },
+    {
+      "section": "ai",
+      "title": "ComfyUI",
+      "tag": "工作流",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0",
+      "description": "制作图像和视频工作流。升级前对照发行说明，确认自定义节点是否兼容。",
+      "meta": "v0.48.0",
+      "date": "2026-12-09",
+      "source": "GitHub Releases"
+    },
+    {
+      "section": "ai",
+      "title": "ComfyUI_frontend",
+      "tag": "工作流",
+      "url": "https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.62.1",
+      "description": "跟进节点编辑器、画布交互与工作流管理的更新。",
+      "meta": "v1.62.1",
+      "date": "2026-12-10",
+      "source": "GitHub Releases"
+    },
+    {
+      "section": "ai",
+      "title": "diffusers",
+      "tag": "视频生成",
+      "url": "https://github.com/huggingface/diffusers/releases/tag/v0.43.0",
+      "description": "查看新接入的扩散模型、图像与视频推理管线和显存优化。",
+      "meta": "v0.43.0",
+      "date": "2026-11-12",
+      "source": "GitHub Releases"
+    },
+    {
+      "section": "ai",
+      "title": "transformers",
+      "tag": "多模态",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+      "description": "跟进新模型支持、推理接口与图文理解能力的变化。",
+      "meta": "v5.27.1",
+      "date": "2026-12-11",
+      "source": "GitHub Releases"
+    },
+    {
+      "section": "ai",
+      "title": "llama.cpp",
+      "tag": "本地推理",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+      "description": "查看本地运行量化模型时可用的硬件加速和推理更新。",
+      "meta": "v1.1.1",
+      "date": "2026-12-04",
+      "source": "GitHub Releases"
+    },
+    {
+      "section": "ai",
+      "title": "ollama",
+      "tag": "本地推理",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+      "description": "查看本地模型服务的版本变化、模型支持与安装包。",
+      "meta": "v0.40.22",
+      "date": "2026-12-05",
+      "source": "GitHub Releases"
+    },
+    {
+      "section": "oss",
+      "title": "ShayanAbbas1/dbdelve",
+      "url": "https://github.com/ShayanAbbas1/dbdelve",
+      "tag": "开发工具",
+      "description": "Fast and lightweight DB Client made in Rust and GPUI.",
+      "source": "GitHub",
+      "meta": "★ 2,461 · GPL-3.0",
+      "date": "2026-08-17"
+    },
+    {
+      "section": "oss",
+      "title": "sheprd-labs/sheprd",
+      "url": "https://github.com/sheprd-labs/sheprd",
+      "tag": "开发工具",
+      "description": "Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon.",
+      "source": "GitHub",
+      "meta": "★ 2,431 · Apache-2.0",
+      "date": "2026-09-20"
+    },
+    {
+      "section": "oss",
+      "title": "mikehasa/golive-skill",
+      "url": "https://github.com/mikehasa/golive-skill",
+      "tag": "开发工具",
+      "description": "Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: detect → plan → approve → apply → verify. No GoLive account, back",
+      "source": "GitHub",
+      "meta": "★ 1,682 · MIT",
+      "date": "2026-09-23"
+    },
+    {
+      "section": "oss",
+      "title": "Ptero-ai/Ptero",
+      "url": "https://github.com/Ptero-ai/Ptero",
+      "tag": "开发工具",
+      "description": "AI Chat with powerful models for free",
+      "source": "GitHub",
+      "meta": "★ 1,552 · Apache-2.0",
+      "date": "2026-08-18"
+    },
+    {
+      "section": "oss",
+      "title": "strands-labs/strands-decider",
+      "url": "https://github.com/strands-labs/strands-decider",
+      "tag": "机器学习",
+      "description": "A small, fast decision model, or system one model, for agentic workflows. Pick between options or rate on a scale faster than an LLM, with a calibrated confidence on every decision.",
+      "source": "GitHub",
+      "meta": "★ 1,363 · Apache-2.0",
+      "date": "2026-09-29"
+    },
+    {
+      "section": "oss",
+      "title": "receptron/laya",
+      "url": "https://github.com/receptron/laya",
+      "tag": "机器学习",
+      "description": "Run Laya, the open-source Jev-compatible System-1 decision model, from Node.js / TypeScript via ONNX Runtime",
+      "source": "GitHub",
+      "meta": "★ 1,127 · MIT",
+      "date": "2026-09-19"
+    },
+    {
+      "section": "oss",
+      "title": "muellerberndt/cadence",
+      "url": "https://github.com/muellerberndt/cadence",
+      "tag": "机器学习",
+      "description": "Cadence Neural Networks: brains that learn from live experience. System 1 by default: perception, memory, plasticity and action. Optional System 2 for self-observation and slow corrections.",
+      "source": "GitHub",
+      "meta": "★ 648 · GPL-3.0",
+      "date": "2026-09-07"
+    },
+    {
+      "section": "oss",
+      "title": "AbdelStark/awesome-typesafe-jev",
+      "url": "https://github.com/AbdelStark/awesome-typesafe-jev",
+      "tag": "机器学习",
+      "description": "Awesome Jev: a source-backed field guide to TypeSafe's System One model, with SDKs, live demos, agent tools, and independent evaluations.",
+      "source": "GitHub",
+      "meta": "★ 624 · MIT",
+      "date": "2026-09-17"
+    },
+    {
+      "section": "oss",
+      "title": "bve/OpenOSC",
+      "url": "https://github.com/bve/OpenOSC",
+      "tag": "嵌入式",
+      "description": "Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters",
+      "source": "GitHub",
+      "meta": "★ 1,259 · GPL-3.0",
+      "date": "2026-11-13"
+    },
+    {
+      "section": "oss",
+      "title": "agharsallah/esp-labs-web",
+      "url": "https://github.com/agharsallah/esp-labs-web",
+      "tag": "嵌入式",
+      "description": "The ESP32-S3 bench guide as a React app: live pinout, lessons with interactive simulators, a code reader for the esp-labs firmware, and the bench log. In 11 languages.",
+      "source": "GitHub",
+      "meta": "★ 1,221 · MIT",
+      "date": "2026-10-21"
+    },
+    {
+      "section": "oss",
+      "title": "s0lness/awesome-esp32",
+      "url": "https://github.com/s0lness/awesome-esp32",
+      "tag": "嵌入式",
+      "description": "Hand-picked ESP32 projects worth building, copying, or watching run",
+      "source": "GitHub",
+      "meta": "★ 779 · CC0-1.0",
+      "date": "2026-08-19"
+    },
+    {
+      "section": "oss",
+      "title": "Adolanium/hermes-gadget-sdk",
+      "url": "https://github.com/Adolanium/hermes-gadget-sdk",
+      "tag": "嵌入式",
+      "description": "Build voice and text devices for your Hermes Agent, with ESP32 firmware, a Linux client, and a desktop simulator.",
+      "source": "GitHub",
+      "meta": "★ 622 · MIT",
+      "date": "2026-10-03"
+    }
+  ]
+}
