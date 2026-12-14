@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T10:02:27+00:00",
+  "updated": "2026-12-14T10:50:57+00:00",
   "items": [
     {
       "section": "free",
@@ -150,10 +150,10 @@
       "section": "ai",
       "title": "ComfyUI_frontend",
       "tag": "工作流",
-      "url": "https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.62.1",
+      "url": "https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.62.2",
       "description": "跟进节点编辑器、画布交互与工作流管理的更新。",
-      "meta": "v1.62.1",
-      "date": "2026-12-10",
+      "meta": "v1.62.2",
+      "date": "2026-12-14",
       "source": "GitHub Releases"
     },
     {
@@ -203,7 +203,7 @@
       "tag": "开发工具",
       "description": "Fast and lightweight DB Client made in Rust and GPUI.",
       "source": "GitHub",
-      "meta": "★ 2,600 · GPL-3.0",
+      "meta": "★ 2,680 · GPL-3.0",
       "date": "2026-08-17"
     },
     {
@@ -213,7 +213,7 @@
       "tag": "开发工具",
       "description": "Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon.",
       "source": "GitHub",
-      "meta": "★ 2,431 · Apache-2.0",
+      "meta": "★ 2,438 · Apache-2.0",
       "date": "2026-09-20"
     },
     {
@@ -223,7 +223,7 @@
       "tag": "开发工具",
       "description": "Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: detect → plan → approve → apply → verify. No GoLive account, back",
       "source": "GitHub",
-      "meta": "★ 1,690 · MIT",
+      "meta": "★ 1,695 · MIT",
       "date": "2026-09-23"
     },
     {
@@ -243,7 +243,7 @@
       "tag": "机器学习",
       "description": "A small, fast decision model, or system one model, for agentic workflows. Pick between options or rate on a scale faster than an LLM, with a calibrated confidence on every decision.",
       "source": "GitHub",
-      "meta": "★ 1,365 · Apache-2.0",
+      "meta": "★ 1,367 · Apache-2.0",
       "date": "2026-09-29"
     },
     {
@@ -253,7 +253,7 @@
       "tag": "机器学习",
       "description": "Run Laya, the open-source Jev-compatible System-1 decision model, from Node.js / TypeScript via ONNX Runtime",
       "source": "GitHub",
-      "meta": "★ 1,130 · MIT",
+      "meta": "★ 1,131 · MIT",
       "date": "2026-09-19"
     },
     {
@@ -263,7 +263,7 @@
       "tag": "机器学习",
       "description": "Deep real-time settling neural networks inspired by biology. No backprop, no frozen weights, no context window. Memories are stored into a multi-head recall window, then consolidated into synaptic weights.",
       "source": "GitHub",
-      "meta": "★ 649 · GPL-3.0",
+      "meta": "★ 667 · GPL-3.0",
       "date": "2026-09-07"
     },
     {
@@ -283,7 +283,7 @@
       "tag": "嵌入式",
       "description": "Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters",
       "source": "GitHub",
-      "meta": "★ 1,282 · GPL-3.0",
+      "meta": "★ 1,313 · GPL-3.0",
       "date": "2026-11-13"
     },
     {
@@ -293,7 +293,7 @@
       "tag": "嵌入式",
       "description": "The ESP32-S3 bench guide as a React app: live pinout, lessons with interactive simulators, a code reader for the esp-labs firmware, and the bench log. In 11 languages.",
       "source": "GitHub",
-      "meta": "★ 1,230 · MIT",
+      "meta": "★ 1,241 · MIT",
       "date": "2026-10-21"
     },
     {
@@ -303,7 +303,7 @@
       "tag": "嵌入式",
       "description": "Hand-picked ESP32 projects worth building, copying, or watching run",
       "source": "GitHub",
-      "meta": "★ 783 · CC0-1.0",
+      "meta": "★ 791 · CC0-1.0",
       "date": "2026-08-19"
     },
     {
@@ -313,7 +313,7 @@
       "tag": "嵌入式",
       "description": "Build voice and text devices for your Hermes Agent, with ESP32 firmware, a Linux client, and a desktop simulator.",
       "source": "GitHub",
-      "meta": "★ 625 · MIT",
+      "meta": "★ 631 · MIT",
       "date": "2026-10-03"
     }
   ]
