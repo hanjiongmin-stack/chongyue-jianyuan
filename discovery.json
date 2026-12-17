@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:13:53+00:00",
+  "updated": "2026-12-17T03:18:39+00:00",
   "items": [
     {
       "section": "free",
@@ -180,20 +180,20 @@
       "section": "ai",
       "title": "llama.cpp",
       "tag": "本地推理",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
       "description": "查看本地运行量化模型时可用的硬件加速和推理更新。",
-      "meta": "v1.1.1",
-      "date": "2026-12-04",
+      "meta": "v1.2.0",
+      "date": "2026-12-16",
       "source": "GitHub Releases"
     },
     {
       "section": "ai",
       "title": "ollama",
       "tag": "本地推理",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
       "description": "查看本地模型服务的版本变化、模型支持与安装包。",
-      "meta": "v0.40.22",
-      "date": "2026-12-05",
+      "meta": "v0.40.23",
+      "date": "2026-12-14",
       "source": "GitHub Releases"
     },
     {
@@ -203,7 +203,7 @@
       "tag": "开发工具",
       "description": "Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon.",
       "source": "GitHub",
-      "meta": "★ 2,447 · Apache-2.0",
+      "meta": "★ 2,449 · Apache-2.0",
       "date": "2026-09-20"
     },
     {
@@ -213,7 +213,7 @@
       "tag": "开发工具",
       "description": "Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: detect → plan → approve → apply → verify. No GoLive account, back",
       "source": "GitHub",
-      "meta": "★ 1,704 · MIT",
+      "meta": "★ 1,708 · MIT",
       "date": "2026-09-23"
     },
     {
@@ -223,7 +223,7 @@
       "tag": "开发工具",
       "description": "Open Factory Spec is an open, declarative specification for building software factories.",
       "source": "GitHub",
-      "meta": "★ 1,436 · MIT",
+      "meta": "★ 1,496 · MIT",
       "date": "2026-12-09"
     },
     {
@@ -233,7 +233,7 @@
       "tag": "开发工具",
       "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
       "source": "GitHub",
-      "meta": "★ 1,416 · MIT",
+      "meta": "★ 1,473 · MIT",
       "date": "2026-11-04"
     },
     {
@@ -243,7 +243,7 @@
       "tag": "机器学习",
       "description": "A small, fast decision model, or system one model, for agentic workflows. Pick between options or rate on a scale faster than an LLM, with a calibrated confidence on every decision.",
       "source": "GitHub",
-      "meta": "★ 1,375 · Apache-2.0",
+      "meta": "★ 1,378 · Apache-2.0",
       "date": "2026-09-29"
     },
     {
@@ -253,7 +253,7 @@
       "tag": "机器学习",
       "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
       "source": "GitHub",
-      "meta": "★ 1,162 · MIT",
+      "meta": "★ 1,338 · MIT",
       "date": "2026-11-26"
     },
     {
@@ -273,7 +273,7 @@
       "tag": "机器学习",
       "description": "Deep real-time settling neural networks inspired by biology. No backprop, no frozen weights, no context window. Memories are stored into a multi-head recall window, then consolidated into synaptic weights.",
       "source": "GitHub",
-      "meta": "★ 670 · GPL-3.0",
+      "meta": "★ 671 · GPL-3.0",
       "date": "2026-09-07"
     },
     {
@@ -283,7 +283,7 @@
       "tag": "嵌入式",
       "description": "Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters",
       "source": "GitHub",
-      "meta": "★ 1,390 · GPL-3.0",
+      "meta": "★ 1,415 · GPL-3.0",
       "date": "2026-11-13"
     },
     {
@@ -293,18 +293,8 @@
       "tag": "嵌入式",
       "description": "The ESP32-S3 bench guide as a React app: live pinout, lessons with interactive simulators, a code reader for the esp-labs firmware, and the bench log. In 11 languages.",
       "source": "GitHub",
-      "meta": "★ 1,268 · MIT",
+      "meta": "★ 1,275 · MIT",
       "date": "2026-10-21"
-    },
-    {
-      "section": "oss",
-      "title": "s0lness/awesome-esp32",
-      "url": "https://github.com/s0lness/awesome-esp32",
-      "tag": "嵌入式",
-      "description": "Hand-picked ESP32 projects worth building, copying, or watching run",
-      "source": "GitHub",
-      "meta": "★ 796 · CC0-1.0",
-      "date": "2026-08-19"
     },
     {
       "section": "oss",
@@ -313,8 +303,18 @@
       "tag": "嵌入式",
       "description": "Build voice and text devices for your Hermes Agent, with ESP32 firmware, a Linux client, and a desktop simulator.",
       "source": "GitHub",
-      "meta": "★ 637 · MIT",
+      "meta": "★ 639 · MIT",
       "date": "2026-10-03"
+    },
+    {
+      "section": "oss",
+      "title": "CoretechR/PicoLab",
+      "url": "https://github.com/CoretechR/PicoLab",
+      "tag": "嵌入式",
+      "description": "Web-GUI Embedded Multitool",
+      "source": "GitHub",
+      "meta": "★ 386 · GPL-3.0",
+      "date": "2026-10-18"
     }
   ]
 }
