@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:18:39+00:00",
+  "updated": "2026-12-18T02:27:57+00:00",
   "items": [
     {
       "section": "free",
@@ -203,7 +203,7 @@
       "tag": "开发工具",
       "description": "Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon.",
       "source": "GitHub",
-      "meta": "★ 2,449 · Apache-2.0",
+      "meta": "★ 2,457 · Apache-2.0",
       "date": "2026-09-20"
     },
     {
@@ -213,7 +213,7 @@
       "tag": "开发工具",
       "description": "Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: detect → plan → approve → apply → verify. No GoLive account, back",
       "source": "GitHub",
-      "meta": "★ 1,708 · MIT",
+      "meta": "★ 1,710 · MIT",
       "date": "2026-09-23"
     },
     {
@@ -223,7 +223,7 @@
       "tag": "开发工具",
       "description": "Open Factory Spec is an open, declarative specification for building software factories.",
       "source": "GitHub",
-      "meta": "★ 1,496 · MIT",
+      "meta": "★ 1,617 · MIT",
       "date": "2026-12-09"
     },
     {
@@ -233,18 +233,8 @@
       "tag": "开发工具",
       "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
       "source": "GitHub",
-      "meta": "★ 1,473 · MIT",
+      "meta": "★ 1,552 · MIT",
       "date": "2026-11-04"
-    },
-    {
-      "section": "oss",
-      "title": "strands-labs/strands-decider",
-      "url": "https://github.com/strands-labs/strands-decider",
-      "tag": "机器学习",
-      "description": "A small, fast decision model, or system one model, for agentic workflows. Pick between options or rate on a scale faster than an LLM, with a calibrated confidence on every decision.",
-      "source": "GitHub",
-      "meta": "★ 1,378 · Apache-2.0",
-      "date": "2026-09-29"
     },
     {
       "section": "oss",
@@ -253,8 +243,18 @@
       "tag": "机器学习",
       "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
       "source": "GitHub",
-      "meta": "★ 1,338 · MIT",
+      "meta": "★ 1,410 · MIT",
       "date": "2026-11-26"
+    },
+    {
+      "section": "oss",
+      "title": "strands-labs/strands-decider",
+      "url": "https://github.com/strands-labs/strands-decider",
+      "tag": "机器学习",
+      "description": "A small, fast decision model, or system one model, for agentic workflows. Pick between options or rate on a scale faster than an LLM, with a calibrated confidence on every decision.",
+      "source": "GitHub",
+      "meta": "★ 1,381 · Apache-2.0",
+      "date": "2026-09-29"
     },
     {
       "section": "oss",
@@ -263,18 +263,18 @@
       "tag": "机器学习",
       "description": "Run Laya, the open-source Jev-compatible System-1 decision model, from Node.js / TypeScript via ONNX Runtime",
       "source": "GitHub",
-      "meta": "★ 1,136 · MIT",
+      "meta": "★ 1,137 · MIT",
       "date": "2026-09-19"
     },
     {
       "section": "oss",
-      "title": "muellerberndt/cadence",
-      "url": "https://github.com/muellerberndt/cadence",
+      "title": "ds-kimi/keytremor",
+      "url": "https://github.com/ds-kimi/keytremor",
       "tag": "机器学习",
-      "description": "Deep real-time settling neural networks inspired by biology. No backprop, no frozen weights, no context window. Memories are stored into a multi-head recall window, then consolidated into synaptic weights.",
+      "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
       "source": "GitHub",
-      "meta": "★ 671 · GPL-3.0",
-      "date": "2026-09-07"
+      "meta": "★ 695 · MIT",
+      "date": "2026-12-14"
     },
     {
       "section": "oss",
@@ -283,7 +283,7 @@
       "tag": "嵌入式",
       "description": "Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters",
       "source": "GitHub",
-      "meta": "★ 1,415 · GPL-3.0",
+      "meta": "★ 1,450 · GPL-3.0",
       "date": "2026-11-13"
     },
     {
@@ -293,7 +293,7 @@
       "tag": "嵌入式",
       "description": "The ESP32-S3 bench guide as a React app: live pinout, lessons with interactive simulators, a code reader for the esp-labs firmware, and the bench log. In 11 languages.",
       "source": "GitHub",
-      "meta": "★ 1,275 · MIT",
+      "meta": "★ 1,280 · MIT",
       "date": "2026-10-21"
     },
     {
@@ -308,13 +308,13 @@
     },
     {
       "section": "oss",
-      "title": "CoretechR/PicoLab",
-      "url": "https://github.com/CoretechR/PicoLab",
+      "title": "brunnojob/pid-pressure-control",
+      "url": "https://github.com/brunnojob/pid-pressure-control",
       "tag": "嵌入式",
-      "description": "Web-GUI Embedded Multitool",
+      "description": "C++ pressure regulation lab with calibrated sensing, PID tuning and fault handling.",
       "source": "GitHub",
-      "meta": "★ 386 · GPL-3.0",
-      "date": "2026-10-18"
+      "meta": "★ 390 · MIT",
+      "date": "2026-09-29"
     }
   ]
 }
