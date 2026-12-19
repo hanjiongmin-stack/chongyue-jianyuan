@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T02:27:57+00:00",
+  "updated": "2026-12-19T02:17:13+00:00",
   "items": [
     {
       "section": "free",
@@ -190,10 +190,10 @@
       "section": "ai",
       "title": "ollama",
       "tag": "本地推理",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
       "description": "查看本地模型服务的版本变化、模型支持与安装包。",
-      "meta": "v0.40.23",
-      "date": "2026-12-14",
+      "meta": "v0.40.24",
+      "date": "2026-12-17",
       "source": "GitHub Releases"
     },
     {
@@ -203,8 +203,18 @@
       "tag": "开发工具",
       "description": "Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon.",
       "source": "GitHub",
-      "meta": "★ 2,457 · Apache-2.0",
+      "meta": "★ 2,460 · Apache-2.0",
       "date": "2026-09-20"
+    },
+    {
+      "section": "oss",
+      "title": "komako-workshop/stringers",
+      "url": "https://github.com/komako-workshop/stringers",
+      "tag": "开发工具",
+      "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
+      "source": "GitHub",
+      "meta": "★ 1,724 · MIT",
+      "date": "2026-11-04"
     },
     {
       "section": "oss",
@@ -213,7 +223,7 @@
       "tag": "开发工具",
       "description": "Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: detect → plan → approve → apply → verify. No GoLive account, back",
       "source": "GitHub",
-      "meta": "★ 1,710 · MIT",
+      "meta": "★ 1,713 · MIT",
       "date": "2026-09-23"
     },
     {
@@ -223,18 +233,8 @@
       "tag": "开发工具",
       "description": "Open Factory Spec is an open, declarative specification for building software factories.",
       "source": "GitHub",
-      "meta": "★ 1,617 · MIT",
+      "meta": "★ 1,671 · MIT",
       "date": "2026-12-09"
-    },
-    {
-      "section": "oss",
-      "title": "komako-workshop/stringers",
-      "url": "https://github.com/komako-workshop/stringers",
-      "tag": "开发工具",
-      "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
-      "source": "GitHub",
-      "meta": "★ 1,552 · MIT",
-      "date": "2026-11-04"
     },
     {
       "section": "oss",
@@ -243,7 +243,7 @@
       "tag": "机器学习",
       "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
       "source": "GitHub",
-      "meta": "★ 1,410 · MIT",
+      "meta": "★ 1,493 · MIT",
       "date": "2026-11-26"
     },
     {
@@ -253,7 +253,7 @@
       "tag": "机器学习",
       "description": "A small, fast decision model, or system one model, for agentic workflows. Pick between options or rate on a scale faster than an LLM, with a calibrated confidence on every decision.",
       "source": "GitHub",
-      "meta": "★ 1,381 · Apache-2.0",
+      "meta": "★ 1,382 · Apache-2.0",
       "date": "2026-09-29"
     },
     {
@@ -273,7 +273,7 @@
       "tag": "机器学习",
       "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
       "source": "GitHub",
-      "meta": "★ 695 · MIT",
+      "meta": "★ 731 · MIT",
       "date": "2026-12-14"
     },
     {
@@ -283,7 +283,7 @@
       "tag": "嵌入式",
       "description": "Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters",
       "source": "GitHub",
-      "meta": "★ 1,450 · GPL-3.0",
+      "meta": "★ 1,486 · GPL-3.0",
       "date": "2026-11-13"
     },
     {
@@ -293,7 +293,7 @@
       "tag": "嵌入式",
       "description": "The ESP32-S3 bench guide as a React app: live pinout, lessons with interactive simulators, a code reader for the esp-labs firmware, and the bench log. In 11 languages.",
       "source": "GitHub",
-      "meta": "★ 1,280 · MIT",
+      "meta": "★ 1,294 · MIT",
       "date": "2026-10-21"
     },
     {
@@ -303,7 +303,7 @@
       "tag": "嵌入式",
       "description": "Build voice and text devices for your Hermes Agent, with ESP32 firmware, a Linux client, and a desktop simulator.",
       "source": "GitHub",
-      "meta": "★ 639 · MIT",
+      "meta": "★ 641 · MIT",
       "date": "2026-10-03"
     },
     {
@@ -313,7 +313,7 @@
       "tag": "嵌入式",
       "description": "C++ pressure regulation lab with calibrated sensing, PID tuning and fault handling.",
       "source": "GitHub",
-      "meta": "★ 390 · MIT",
+      "meta": "★ 395 · MIT",
       "date": "2026-09-29"
     }
   ]
