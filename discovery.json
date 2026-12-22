@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T02:16:39+00:00",
+  "updated": "2026-12-22T03:57:30+00:00",
   "items": [
     {
       "section": "free",
@@ -150,10 +150,10 @@
       "section": "ai",
       "title": "ComfyUI_frontend",
       "tag": "工作流",
-      "url": "https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.62.3",
+      "url": "https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.63.0",
       "description": "跟进节点编辑器、画布交互与工作流管理的更新。",
-      "meta": "v1.62.3",
-      "date": "2026-12-15",
+      "meta": "v1.63.0",
+      "date": "2026-12-21",
       "source": "GitHub Releases"
     },
     {
@@ -198,12 +198,22 @@
     },
     {
       "section": "oss",
+      "title": "stencil-hq/tern",
+      "url": "https://github.com/stencil-hq/tern",
+      "tag": "开发工具",
+      "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+      "source": "GitHub",
+      "meta": "★ 2,604 · MIT",
+      "date": "2026-12-08"
+    },
+    {
+      "section": "oss",
       "title": "sheprd-labs/sheprd",
       "url": "https://github.com/sheprd-labs/sheprd",
       "tag": "开发工具",
       "description": "Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon.",
       "source": "GitHub",
-      "meta": "★ 2,474 · Apache-2.0",
+      "meta": "★ 2,483 · Apache-2.0",
       "date": "2026-09-20"
     },
     {
@@ -211,9 +221,9 @@
       "title": "komako-workshop/stringers",
       "url": "https://github.com/komako-workshop/stringers",
       "tag": "开发工具",
-      "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
+      "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 160 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
       "source": "GitHub",
-      "meta": "★ 1,880 · MIT",
+      "meta": "★ 1,977 · MIT",
       "date": "2026-11-04"
     },
     {
@@ -223,18 +233,8 @@
       "tag": "开发工具",
       "description": "Open Factory Spec is an open, declarative specification for building software factories.",
       "source": "GitHub",
-      "meta": "★ 1,727 · MIT",
+      "meta": "★ 1,766 · MIT",
       "date": "2026-12-09"
-    },
-    {
-      "section": "oss",
-      "title": "mikehasa/golive-skill",
-      "url": "https://github.com/mikehasa/golive-skill",
-      "tag": "开发工具",
-      "description": "Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: detect → plan → approve → apply → verify. No GoLive account, back",
-      "source": "GitHub",
-      "meta": "★ 1,723 · MIT",
-      "date": "2026-09-23"
     },
     {
       "section": "oss",
@@ -243,7 +243,7 @@
       "tag": "机器学习",
       "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
       "source": "GitHub",
-      "meta": "★ 1,540 · MIT",
+      "meta": "★ 1,578 · MIT",
       "date": "2026-11-26"
     },
     {
@@ -253,7 +253,7 @@
       "tag": "机器学习",
       "description": "A small, fast decision model, or system one model, for agentic workflows. Pick between options or rate on a scale faster than an LLM, with a calibrated confidence on every decision.",
       "source": "GitHub",
-      "meta": "★ 1,386 · Apache-2.0",
+      "meta": "★ 1,387 · Apache-2.0",
       "date": "2026-09-29"
     },
     {
@@ -263,7 +263,7 @@
       "tag": "机器学习",
       "description": "Run Laya, the open-source Jev-compatible System-1 decision model, from Node.js / TypeScript via ONNX Runtime",
       "source": "GitHub",
-      "meta": "★ 1,138 · MIT",
+      "meta": "★ 1,139 · MIT",
       "date": "2026-09-19"
     },
     {
@@ -273,7 +273,7 @@
       "tag": "机器学习",
       "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
       "source": "GitHub",
-      "meta": "★ 783 · MIT",
+      "meta": "★ 797 · MIT",
       "date": "2026-12-14"
     },
     {
@@ -283,7 +283,7 @@
       "tag": "嵌入式",
       "description": "Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters",
       "source": "GitHub",
-      "meta": "★ 1,534 · GPL-3.0",
+      "meta": "★ 1,557 · GPL-3.0",
       "date": "2026-11-13"
     },
     {
@@ -293,7 +293,7 @@
       "tag": "嵌入式",
       "description": "The ESP32-S3 bench guide as a React app: live pinout, lessons with interactive simulators, a code reader for the esp-labs firmware, and the bench log. In 11 languages.",
       "source": "GitHub",
-      "meta": "★ 1,304 · MIT",
+      "meta": "★ 1,315 · MIT",
       "date": "2026-10-21"
     },
     {
@@ -303,7 +303,7 @@
       "tag": "嵌入式",
       "description": "Build voice and text devices for your Hermes Agent, with ESP32 firmware, a Linux client, and a desktop simulator.",
       "source": "GitHub",
-      "meta": "★ 644 · MIT",
+      "meta": "★ 646 · MIT",
       "date": "2026-10-03"
     },
     {
@@ -313,7 +313,7 @@
       "tag": "嵌入式",
       "description": "C++ pressure regulation lab with calibrated sensing, PID tuning and fault handling.",
       "source": "GitHub",
-      "meta": "★ 398 · MIT",
+      "meta": "★ 399 · MIT",
       "date": "2026-09-29"
     }
   ]
