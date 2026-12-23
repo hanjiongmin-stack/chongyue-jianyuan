@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:57:30+00:00",
+  "updated": "2026-12-23T03:23:04+00:00",
   "items": [
     {
       "section": "free",
@@ -203,7 +203,7 @@
       "tag": "开发工具",
       "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
       "source": "GitHub",
-      "meta": "★ 2,604 · MIT",
+      "meta": "★ 2,881 · MIT",
       "date": "2026-12-08"
     },
     {
@@ -213,7 +213,7 @@
       "tag": "开发工具",
       "description": "Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon.",
       "source": "GitHub",
-      "meta": "★ 2,483 · Apache-2.0",
+      "meta": "★ 2,487 · Apache-2.0",
       "date": "2026-09-20"
     },
     {
@@ -223,7 +223,7 @@
       "tag": "开发工具",
       "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 160 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
       "source": "GitHub",
-      "meta": "★ 1,977 · MIT",
+      "meta": "★ 2,055 · MIT",
       "date": "2026-11-04"
     },
     {
@@ -233,7 +233,7 @@
       "tag": "开发工具",
       "description": "Open Factory Spec is an open, declarative specification for building software factories.",
       "source": "GitHub",
-      "meta": "★ 1,766 · MIT",
+      "meta": "★ 1,785 · MIT",
       "date": "2026-12-09"
     },
     {
@@ -243,7 +243,7 @@
       "tag": "机器学习",
       "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
       "source": "GitHub",
-      "meta": "★ 1,578 · MIT",
+      "meta": "★ 1,632 · MIT",
       "date": "2026-11-26"
     },
     {
@@ -253,7 +253,7 @@
       "tag": "机器学习",
       "description": "A small, fast decision model, or system one model, for agentic workflows. Pick between options or rate on a scale faster than an LLM, with a calibrated confidence on every decision.",
       "source": "GitHub",
-      "meta": "★ 1,387 · Apache-2.0",
+      "meta": "★ 1,390 · Apache-2.0",
       "date": "2026-09-29"
     },
     {
@@ -263,7 +263,7 @@
       "tag": "机器学习",
       "description": "Run Laya, the open-source Jev-compatible System-1 decision model, from Node.js / TypeScript via ONNX Runtime",
       "source": "GitHub",
-      "meta": "★ 1,139 · MIT",
+      "meta": "★ 1,141 · MIT",
       "date": "2026-09-19"
     },
     {
@@ -273,7 +273,7 @@
       "tag": "机器学习",
       "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
       "source": "GitHub",
-      "meta": "★ 797 · MIT",
+      "meta": "★ 805 · MIT",
       "date": "2026-12-14"
     },
     {
@@ -283,7 +283,7 @@
       "tag": "嵌入式",
       "description": "Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters",
       "source": "GitHub",
-      "meta": "★ 1,557 · GPL-3.0",
+      "meta": "★ 1,570 · GPL-3.0",
       "date": "2026-11-13"
     },
     {
@@ -293,7 +293,7 @@
       "tag": "嵌入式",
       "description": "The ESP32-S3 bench guide as a React app: live pinout, lessons with interactive simulators, a code reader for the esp-labs firmware, and the bench log. In 11 languages.",
       "source": "GitHub",
-      "meta": "★ 1,315 · MIT",
+      "meta": "★ 1,325 · MIT",
       "date": "2026-10-21"
     },
     {
@@ -313,7 +313,7 @@
       "tag": "嵌入式",
       "description": "C++ pressure regulation lab with calibrated sensing, PID tuning and fault handling.",
       "source": "GitHub",
-      "meta": "★ 399 · MIT",
+      "meta": "★ 400 · MIT",
       "date": "2026-09-29"
     }
   ]
