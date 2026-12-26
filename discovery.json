@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T03:12:12+00:00",
+  "updated": "2026-12-26T03:06:20+00:00",
   "items": [
     {
       "section": "free",
@@ -198,23 +198,23 @@
     },
     {
       "section": "oss",
-      "title": "sheprd-labs/sheprd",
-      "url": "https://github.com/sheprd-labs/sheprd",
-      "tag": "开发工具",
-      "description": "Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon.",
-      "source": "GitHub",
-      "meta": "★ 2,494 · Apache-2.0",
-      "date": "2026-09-20"
-    },
-    {
-      "section": "oss",
       "title": "KettuAI/Kettu",
       "url": "https://github.com/KettuAI/Kettu",
       "tag": "开发工具",
       "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
       "source": "GitHub",
-      "meta": "★ 2,329 · AGPL-3.0",
+      "meta": "★ 2,587 · AGPL-3.0",
       "date": "2026-10-20"
+    },
+    {
+      "section": "oss",
+      "title": "sheprd-labs/sheprd",
+      "url": "https://github.com/sheprd-labs/sheprd",
+      "tag": "开发工具",
+      "description": "Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon.",
+      "source": "GitHub",
+      "meta": "★ 2,499 · Apache-2.0",
+      "date": "2026-09-20"
     },
     {
       "section": "oss",
@@ -223,7 +223,7 @@
       "tag": "开发工具",
       "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 160 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
       "source": "GitHub",
-      "meta": "★ 2,191 · MIT",
+      "meta": "★ 2,255 · MIT",
       "date": "2026-11-04"
     },
     {
@@ -233,7 +233,7 @@
       "tag": "开发工具",
       "description": "Open Factory Spec is an open, declarative specification for building software factories.",
       "source": "GitHub",
-      "meta": "★ 1,840 · MIT",
+      "meta": "★ 1,872 · MIT",
       "date": "2026-12-09"
     },
     {
@@ -243,7 +243,7 @@
       "tag": "机器学习",
       "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
       "source": "GitHub",
-      "meta": "★ 1,681 · MIT",
+      "meta": "★ 1,689 · MIT",
       "date": "2026-11-26"
     },
     {
@@ -253,7 +253,7 @@
       "tag": "机器学习",
       "description": "A small, fast decision model, or system one model, for agentic workflows. Pick between options or rate on a scale faster than an LLM, with a calibrated confidence on every decision.",
       "source": "GitHub",
-      "meta": "★ 1,391 · Apache-2.0",
+      "meta": "★ 1,399 · Apache-2.0",
       "date": "2026-09-29"
     },
     {
@@ -263,7 +263,7 @@
       "tag": "机器学习",
       "description": "Run Laya, the open-source Jev-compatible System-1 decision model, from Node.js / TypeScript via ONNX Runtime",
       "source": "GitHub",
-      "meta": "★ 1,145 · MIT",
+      "meta": "★ 1,144 · MIT",
       "date": "2026-09-19"
     },
     {
@@ -273,7 +273,7 @@
       "tag": "机器学习",
       "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
       "source": "GitHub",
-      "meta": "★ 810 · MIT",
+      "meta": "★ 817 · MIT",
       "date": "2026-12-14"
     },
     {
@@ -283,7 +283,7 @@
       "tag": "嵌入式",
       "description": "Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters",
       "source": "GitHub",
-      "meta": "★ 1,602 · GPL-3.0",
+      "meta": "★ 1,619 · GPL-3.0",
       "date": "2026-11-13"
     },
     {
@@ -293,7 +293,7 @@
       "tag": "嵌入式",
       "description": "The ESP32-S3 bench guide as a React app: live pinout, lessons with interactive simulators, a code reader for the esp-labs firmware, and the bench log. In 11 languages.",
       "source": "GitHub",
-      "meta": "★ 1,389 · MIT",
+      "meta": "★ 1,403 · MIT",
       "date": "2026-10-21"
     },
     {
@@ -303,7 +303,7 @@
       "tag": "嵌入式",
       "description": "Source-based Nikon Z30 C 1.20 firmware extensions and patch tools",
       "source": "GitHub",
-      "meta": "★ 697 · MIT",
+      "meta": "★ 719 · MIT",
       "date": "2026-10-08"
     },
     {
@@ -313,7 +313,7 @@
       "tag": "嵌入式",
       "description": "Build voice and text devices for your Hermes Agent, with ESP32 firmware, a Linux client, and a desktop simulator.",
       "source": "GitHub",
-      "meta": "★ 648 · MIT",
+      "meta": "★ 649 · MIT",
       "date": "2026-10-03"
     }
   ]
