@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T02:54:04+00:00",
+  "updated": "2026-12-29T04:41:05+00:00",
   "items": [
     {
       "section": "free",
@@ -111,18 +111,18 @@
     },
     {
       "section": "free",
-      "title": "GitHub Pages",
-      "url": "https://education.github.com/pack#github-pages",
-      "description": "为开源仓库创建静态文档站，或发布个人作品集。",
+      "title": "FrontendMasters",
+      "url": "https://education.github.com/pack#frontendmasters",
+      "description": "练习 JavaScript 和前端工程，查看参与学生可访问的课程。",
       "tag": "学生福利",
       "source": "GitHub Education",
       "meta": "学生包收录 · 条件见官网"
     },
     {
       "section": "free",
-      "title": "FrontendMasters",
-      "url": "https://education.github.com/pack#frontendmasters",
-      "description": "练习 JavaScript 和前端工程，查看参与学生可访问的课程。",
+      "title": "GitHub Pages",
+      "url": "https://education.github.com/pack#github-pages",
+      "description": "为开源仓库创建静态文档站，或发布个人作品集。",
       "tag": "学生福利",
       "source": "GitHub Education",
       "meta": "学生包收录 · 条件见官网"
@@ -198,13 +198,13 @@
     },
     {
       "section": "oss",
-      "title": "KettuAI/Kettu",
-      "url": "https://github.com/KettuAI/Kettu",
+      "title": "komako-workshop/stringers",
+      "url": "https://github.com/komako-workshop/stringers",
       "tag": "开发工具",
-      "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
+      "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 160 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
       "source": "GitHub",
-      "meta": "★ 2,957 · AGPL-3.0",
-      "date": "2026-10-20"
+      "meta": "★ 2,506 · MIT",
+      "date": "2026-11-04"
     },
     {
       "section": "oss",
@@ -213,18 +213,8 @@
       "tag": "开发工具",
       "description": "Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon.",
       "source": "GitHub",
-      "meta": "★ 2,501 · Apache-2.0",
+      "meta": "★ 2,505 · Apache-2.0",
       "date": "2026-09-20"
-    },
-    {
-      "section": "oss",
-      "title": "komako-workshop/stringers",
-      "url": "https://github.com/komako-workshop/stringers",
-      "tag": "开发工具",
-      "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 160 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
-      "source": "GitHub",
-      "meta": "★ 2,421 · MIT",
-      "date": "2026-11-04"
     },
     {
       "section": "oss",
@@ -233,8 +223,28 @@
       "tag": "开发工具",
       "description": "Open Factory Spec is an open, declarative specification for building software factories.",
       "source": "GitHub",
-      "meta": "★ 1,912 · MIT",
+      "meta": "★ 1,928 · MIT",
       "date": "2026-12-09"
+    },
+    {
+      "section": "oss",
+      "title": "rustyardorg/rustyard",
+      "url": "https://github.com/rustyardorg/rustyard",
+      "tag": "开发工具",
+      "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "source": "GitHub",
+      "meta": "★ 1,927 · MIT",
+      "date": "2026-12-14"
+    },
+    {
+      "section": "oss",
+      "title": "Sudhendra/pretrain-index",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "tag": "机器学习",
+      "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "source": "GitHub",
+      "meta": "★ 1,833 · MIT",
+      "date": "2026-12-19"
     },
     {
       "section": "oss",
@@ -243,7 +253,7 @@
       "tag": "机器学习",
       "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
       "source": "GitHub",
-      "meta": "★ 1,722 · MIT",
+      "meta": "★ 1,735 · MIT",
       "date": "2026-11-26"
     },
     {
@@ -253,7 +263,7 @@
       "tag": "机器学习",
       "description": "A small, fast decision model, or system one model, for agentic workflows. Pick between options or rate on a scale faster than an LLM, with a calibrated confidence on every decision.",
       "source": "GitHub",
-      "meta": "★ 1,404 · Apache-2.0",
+      "meta": "★ 1,405 · Apache-2.0",
       "date": "2026-09-29"
     },
     {
@@ -263,18 +273,8 @@
       "tag": "机器学习",
       "description": "Run Laya, the open-source Jev-compatible System-1 decision model, from Node.js / TypeScript via ONNX Runtime",
       "source": "GitHub",
-      "meta": "★ 1,146 · MIT",
+      "meta": "★ 1,147 · MIT",
       "date": "2026-09-19"
-    },
-    {
-      "section": "oss",
-      "title": "ds-kimi/keytremor",
-      "url": "https://github.com/ds-kimi/keytremor",
-      "tag": "机器学习",
-      "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-      "source": "GitHub",
-      "meta": "★ 821 · MIT",
-      "date": "2026-12-14"
     },
     {
       "section": "oss",
@@ -283,7 +283,7 @@
       "tag": "嵌入式",
       "description": "Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters",
       "source": "GitHub",
-      "meta": "★ 1,658 · GPL-3.0",
+      "meta": "★ 1,680 · GPL-3.0",
       "date": "2026-11-13"
     },
     {
@@ -293,7 +293,7 @@
       "tag": "嵌入式",
       "description": "The ESP32-S3 bench guide as a React app: live pinout, lessons with interactive simulators, a code reader for the esp-labs firmware, and the bench log. In 11 languages.",
       "source": "GitHub",
-      "meta": "★ 1,430 · MIT",
+      "meta": "★ 1,444 · MIT",
       "date": "2026-10-21"
     },
     {
@@ -303,7 +303,7 @@
       "tag": "嵌入式",
       "description": "Source-based Nikon Z30 C 1.20 firmware extensions and patch tools",
       "source": "GitHub",
-      "meta": "★ 756 · MIT",
+      "meta": "★ 788 · MIT",
       "date": "2026-10-08"
     },
     {
@@ -313,7 +313,7 @@
       "tag": "嵌入式",
       "description": "Build voice and text devices for your Hermes Agent, with ESP32 firmware, a Linux client, and a desktop simulator.",
       "source": "GitHub",
-      "meta": "★ 656 · MIT",
+      "meta": "★ 659 · MIT",
       "date": "2026-10-03"
     }
   ]
