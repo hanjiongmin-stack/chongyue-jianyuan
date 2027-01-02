@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:50:46+00:00",
+  "updated": "2027-01-02T03:31:39+00:00",
   "items": [
     {
       "section": "free",
@@ -203,7 +203,7 @@
       "tag": "开发工具",
       "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 160 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 2.6M+ app MCP.",
       "source": "GitHub",
-      "meta": "★ 2,710 · MIT",
+      "meta": "★ 2,763 · MIT",
       "date": "2026-11-04"
     },
     {
@@ -213,7 +213,7 @@
       "tag": "开发工具",
       "description": "Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon.",
       "source": "GitHub",
-      "meta": "★ 2,517 · Apache-2.0",
+      "meta": "★ 2,520 · Apache-2.0",
       "date": "2026-09-20"
     },
     {
@@ -223,7 +223,7 @@
       "tag": "开发工具",
       "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
       "source": "GitHub",
-      "meta": "★ 2,171 · MIT",
+      "meta": "★ 2,257 · MIT",
       "date": "2026-12-14"
     },
     {
@@ -233,7 +233,7 @@
       "tag": "开发工具",
       "description": "Open Factory Spec is an open, declarative specification for building software factories.",
       "source": "GitHub",
-      "meta": "★ 2,030 · MIT",
+      "meta": "★ 2,173 · MIT",
       "date": "2026-12-09"
     },
     {
@@ -243,7 +243,7 @@
       "tag": "机器学习",
       "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "source": "GitHub",
-      "meta": "★ 1,844 · MIT",
+      "meta": "★ 1,847 · MIT",
       "date": "2026-12-19"
     },
     {
@@ -253,7 +253,7 @@
       "tag": "机器学习",
       "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
       "source": "GitHub",
-      "meta": "★ 1,751 · MIT",
+      "meta": "★ 1,760 · MIT",
       "date": "2026-11-26"
     },
     {
@@ -263,7 +263,7 @@
       "tag": "机器学习",
       "description": "A small, fast decision model, or system one model, for agentic workflows. Pick between options or rate on a scale faster than an LLM, with a calibrated confidence on every decision.",
       "source": "GitHub",
-      "meta": "★ 1,408 · Apache-2.0",
+      "meta": "★ 1,409 · Apache-2.0",
       "date": "2026-09-29"
     },
     {
@@ -283,7 +283,7 @@
       "tag": "嵌入式",
       "description": "Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters",
       "source": "GitHub",
-      "meta": "★ 1,725 · GPL-3.0",
+      "meta": "★ 1,742 · GPL-3.0",
       "date": "2026-11-13"
     },
     {
@@ -293,7 +293,7 @@
       "tag": "嵌入式",
       "description": "The ESP32-S3 bench guide as a React app: live pinout, lessons with interactive simulators, a code reader for the esp-labs firmware, and the bench log. In 11 languages.",
       "source": "GitHub",
-      "meta": "★ 1,470 · MIT",
+      "meta": "★ 1,480 · MIT",
       "date": "2026-10-21"
     },
     {
@@ -303,18 +303,18 @@
       "tag": "嵌入式",
       "description": "Build voice and text devices for your Hermes Agent, with ESP32 firmware, a Linux client, and a desktop simulator.",
       "source": "GitHub",
-      "meta": "★ 665 · MIT",
+      "meta": "★ 668 · MIT",
       "date": "2026-10-03"
     },
     {
       "section": "oss",
-      "title": "brunnojob/pid-pressure-control",
-      "url": "https://github.com/brunnojob/pid-pressure-control",
+      "title": "kantiai/kanti-tts",
+      "url": "https://github.com/kantiai/kanti-tts",
       "tag": "嵌入式",
-      "description": "C++ pressure regulation lab with calibrated sensing, PID tuning and fault handling.",
+      "description": "English text to speech in 254 KB, engine included. Plain C99.",
       "source": "GitHub",
-      "meta": "★ 432 · MIT",
-      "date": "2026-09-29"
+      "meta": "★ 463 · Apache-2.0",
+      "date": "2026-12-27"
     }
   ]
 }
